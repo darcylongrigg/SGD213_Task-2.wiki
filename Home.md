@@ -1,6 +1,6 @@
 ## Introduction
-This wiki discusses the client requirements for the <PROJECT_NAME> project.
-This project is being completed by <TEAM_NAME> for <CLIENT_NAME>.
+This wiki discusses the client requirements for the SGD213 - Assignment 2 project.
+This project is being completed by <TEAM_NAME> for Sir Dequavis Cornelius Figglebottom III.
 The handover date for the project is the XXth of YY. Add something
 
 
