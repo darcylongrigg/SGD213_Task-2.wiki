@@ -11,7 +11,7 @@ A project by INSERT TEAM NAME's development group
 | Name | Student ID |
 | ------------- |:-------------:|
 | Darcy Longrigg     | 1167201 |
-| col 2 is      | centered      |
+| Katie Bradford      | 1177911 |
 
 
 
