@@ -4,7 +4,14 @@ This project is being completed by INSERT NAME HERE Committee for the Client.
 The handover date for the project is the 7th of June 2025.
 
 
-## Title here idk
+## ASK IN EMAIL FOR NAME Project Proposal
+
+A project by INSERT TEAM NAME's development group
+
+| Name | Student ID |
+| ------------- |:-------------:|
+| Darcy Longrigg     | 1167201 |
+| col 2 is      | centered      |
 
 
 
