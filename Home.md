@@ -1,6 +1,6 @@
 ## Introduction
 This wiki discusses the client requirements for the SGD213 - Assignment 2 project.
-This project is being completed by Committee for the Client.
+This project is being completed by INSERT NAME HERE Committee for the Client.
 The handover date for the project is the XXth of YY. Add something
 
 
