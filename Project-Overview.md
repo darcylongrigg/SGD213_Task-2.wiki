@@ -1,6 +1,3 @@
-
->This is all sample material in here, to give you an idea on how and what to populate each section with. If you think of other sections or a different document layout, please do use it!
-
 ## Design
 [//]: # (How will you meet the client's brief, their expectations, and their requirements.)
 
@@ -73,8 +70,13 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 [//]: # (If dealing in person, agreements should be signed so that additional work can be billed)
 | Client Name | Date | Signature |
 | --- | --- | --- |
-| John Doe | 12-34-5678 | ________ |
+| Darcy Longrigg | 2/4/2025 | darcy |
 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
 | Jane Doe | 12-34-5678 | ________ |
+
+emails
+darcy - client and project name
+katie - 
+teeara - 
