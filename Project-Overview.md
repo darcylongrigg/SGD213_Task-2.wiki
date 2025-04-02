@@ -87,7 +87,7 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
-| Darcy Longrigg | | steve minecraft |
+| Darcy Longrigg | 2/4/2025 | darcy|
 
 emails
 darcy - client and project name
