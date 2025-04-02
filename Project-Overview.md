@@ -10,6 +10,11 @@ Players play as humanoid donuts trained in the art of ninjitsu.
 Players cooperate in teams of 2 to overcome the other teams in an arena-style, top-down, dagger-throwing, action-brawler. 
 After gaining victory, the winning team is given the opportunity to unlock epic loot by facing the Dragon...
 
+### Brief
+Hello! I’m looking for a simple 2D/3D sidescroller platformer game (2D sprites or 3D models - Must be sidescrolling). I want to focus on the art and I’m not so good with programming. I would need the game to be laid out in a way I could make levels, and enemies, control a player, and create pickups. 
+
+I would like the player to be able to walk, run, jump, and be damaged. This would be very similar to the old-school Mario games! However, I want to put my art spin on it.
+
 ### Begin Date
 
 May 6th, 2025
