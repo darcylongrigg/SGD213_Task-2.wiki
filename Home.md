@@ -12,7 +12,7 @@ A project by INSERT TEAM NAME's development group
 | ------------- |:-------------:|
 | Darcy Longrigg     | 1167201 |
 | Katie Bradford      | 1177911 |
-
+|               |           |
 
 
 ## Table of Contents
