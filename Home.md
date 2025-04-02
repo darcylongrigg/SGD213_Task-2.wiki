@@ -1,12 +1,12 @@
 ## Introduction
 This wiki discusses the client requirements for the SGD213 - Assignment 2 project.
-This project is being completed by INSERT NAME HERE Committee for the Client.
+This project is being completed by The Deep Studios for the Client.
 The handover date for the project is the 7th of June 2025.
 
 
 ## ASK IN EMAIL FOR NAME Project Proposal
 
-A project by INSERT TEAM NAME's development group
+A project by The Deep Studios development group
 
 | Name | Student ID |
 | ------------- |:-------------:|
