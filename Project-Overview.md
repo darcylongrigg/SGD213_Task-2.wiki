@@ -7,8 +7,8 @@
 ### Description
 [//]: # (This is the elevator pitch, sell the idea)
 Players control a character navigating an ever-changing environment with the goal of reaching the end of the level.
-Players can run, walk, jump and take damage.
-The platforming is centred around the art style and incorporates both 2D and 3D elements.
+Players can run, walk, jump and take damage in 
+The platforming is centered around the art style and incorporates both 2D and 3D elements.
 
 Players play as humanoid donuts trained in the art of ninjitsu. 
 Players cooperate in teams of 2 to overcome the other teams in an arena-style, top-down, dagger-throwing, action-brawler. 
