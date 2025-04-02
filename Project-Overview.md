@@ -2,7 +2,7 @@
 [//]: # (How will you meet the client's brief, their expectations, and their requirements.)
 
 ### Project Name
-Donuts, Daggers & Dragons and other things and things bahhhhh
+??xyz
 
 ### Description
 [//]: # (This is the elevator pitch, sell the idea)
@@ -12,7 +12,11 @@ After gaining victory, the winning team is given the opportunity to unlock epic 
 
 ### Begin Date
 
+May 6th, 2025
+
 ### End Date
+
+June 7th, 2025
 
 ### Justification
 Read the design justification [here](project_justification.md).
@@ -70,11 +74,11 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 [//]: # (If dealing in person, agreements should be signed so that additional work can be billed)
 | Client Name | Date | Signature |
 | --- | --- | --- |
-| Darcy Longrigg | 2/4/2025 | darcy |
+| xyz |  | xyz |
 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
-| Jane Doe | 12-34-5678 | ________ |
+| Darcy Longrigg | | steve minecraft |
 
 emails
 darcy - client and project name
