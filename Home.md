@@ -21,5 +21,5 @@ These are the two main areas of the assessment. Make a change!
 
 [//]: # (You can link to other pages in your wiki, or you can keep it inline)
 * [Project Overview](https://github.com/darcylongrigg/SGD213_Task-2/wiki/Project-Overview)
-* [Architecture](Architecture/index.md)
+* [Architecture](https://github.com/darcylongrigg/SGD213_Task-2/wiki/Architecture)
 * [Constraints & Risks](https://github.com/darcylongrigg/SGD213_Task-2/wiki/Constraints-and-Risks)
