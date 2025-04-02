@@ -10,9 +10,9 @@ A project by INSERT TEAM NAME's development group
 
 | Name | Student ID |
 | ------------- |:-------------:|
-| Darcy Longrigg     | 1167201 |
-| Katie Bradford      | 1177911 |
-|               |           |
+| Darcy Longrigg   | 1167201 |
+| Katie Bradford   | 1177911 |
+| Teeara Thomson   | 1176519 |
 
 
 ## Table of Contents
