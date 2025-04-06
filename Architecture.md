@@ -6,7 +6,7 @@ This section of the wiki discusses the technical requirements for <PROJECT NAME>
 
 ***
 
-## Architectural Options
+## Architecture Options
 
 ### Type 1
 
