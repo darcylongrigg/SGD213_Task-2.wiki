@@ -19,7 +19,7 @@ May 6th, 2025
 June 7th, 2025
 
 ### Justification
-Read the design justification [here](project_justification.md).
+Read the design justification [here](https://github.com/darcylongrigg/SGD213_Task-2/wiki/Justification).
 
 ---
 
