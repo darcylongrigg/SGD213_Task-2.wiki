@@ -1,20 +1,20 @@
 # Project Overview
 
 ## Design
-[//]: # (How will you meet the client's brief, their expectations, and their requirements.)
+> (How will you meet the client's brief, their expectations, and their requirements.)
 
 ### Project Name
 ??xyz
 
 ### Description ELABORATE ON PLS <333
-[//]: # (This is the elevator pitch, sell the idea)
+>(This is the elevator pitch, sell the idea)
 Players control a customizable character navigating an ever-changing environment with the goal of reaching the end of the level.
 Players can run, walk, jump and take damage in a 2D and 3D world.
 The platforming is centered around the art style and incorporates both 2D and 3D elements.
 
 ### Begin Date
 
-May 6th, 2025
+May 4th, 2025
 
 ### End Date
 
@@ -30,62 +30,63 @@ The client is seeking a simple sidescroller platformer game to be developed with
 * Player must be able to walk, run, jump, and be damaged.
 
 ### Communication
-(Add communication via emails here)
+> (Add communication via emails here)
 
-(example questions from the template, we might wanna change or add some more?)
+> (example questions from the template, we might wanna change or add some more?)
 
-When do you need this prototype by?
+> When do you need this prototype by?
 
-What kind of games do you think are good?
+> What kind of games do you think are good?
 
-Since you only need a prototype, are you happy for us to focus on gameplay and use based gemoetry for art assets?
+> Since you only need a prototype, are you happy for us to focus on gameplay and use based gemoetry for art assets?
 
-Do you need a menu system?
+> Do you need a menu system?
 
-Are there any themes you think are popular or you would like to see in your game?
+> Are there any themes you think are popular or you would like to see in your game?
 
 ## Justification
-explain your design decisions in regards to the clients requirements
+> explain your design decisions in regards to the clients requirements
 
 ---
 
 ## Statement of Works
-[//]: # (This section is about managing expectations; list out all of the qualities that will be in the final product)
+> (This section is about managing expectations; list out all of the qualities that will be in the final product)
 
 ### Requirements
-[//]: # (What are the requirements of the finished project?)
-* Needs the product in 5 weeks.
-* Gameplay should be fast-paced
-* Rounds should be short
-* Should be quick to restart
-* Feedback is a major point
-* People should be drawn to it by it's appearance
-    * Needs a catchy name
+> (What are the requirements of the finished project?)
+> * Needs the product in 5 weeks.
+> * Gameplay should be fast-paced
+> * Rounds should be short
+> * Should be quick to restart
+> * Feedback is a major point
+> * People should be drawn to it by it's appearance
+>     * Needs a catchy name
 
 ### Expectations
-[//]: # (What are the client's expectations?)
-* Project delivered on time
-* Weekly updates on progress
-* Communication with the client when design issues encountered
-* Quality transparent project management (add the client)
-* Does **not** require audio
-* Does **not** require high quality art
-    * Can use basic geometry
-    * Should still look nice using colour palettes
+> (What are the client's expectations?)
+> * Project delivered on time
+> * Weekly updates on progress
+> * Communication with the client when design issues encountered
+> * Quality transparent project management (add the client)
+> * Does **not** require audio
+> * Does **not** require high quality art
+>     * Can use basic geometry
+>     * Should still look nice using colour palettes
 
 ### Assumptions
-[//]: # (What are you assuming based on client responses)
-* UI art does not need to be high quality, will just use basic Unity UI sprites
-* Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
+> (What are you assuming based on client responses)
+> * UI art does not need to be high quality, will just use basic Unity UI sprites
+> * Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
 
 ---
 
-[//]: # (### Schedule of Rates)
-[//]: # (This is where you would list your hourly rates and time estimations)
+> (### Schedule of Rates)
+> (This is where you would list your hourly rates and time estimations)
 
 ## Milestones
-[//]: # (Breakdown of phases of development, with estimated delivery times)
-[//]: # (In practice, if you were working on fixed price phases, you would also list expected payment after each phase.)
+> (Breakdown of phases of development, with estimated delivery times)
+> In practice, if you were working on fixed price phases, you would also list expected payment after each phase.)
+
 | Phase | Completion Date |
 | ------------- |:-------------:|
 | Begin Client Specification Document (CSD) | 26/04/2025 |
@@ -96,11 +97,11 @@ explain your design decisions in regards to the clients requirements
 ---
 
 ## Agreement
-[//]: # (List out the arrangement)
+> (List out the arrangement)
 Work will be completed to fit the provided Statement of Works, any work outside of this arrangement will be billed at our hourly rate, or, quoted separately.
 
 ## Signatures
-[//]: # (If dealing in person, agreements should be signed so that additional work can be billed)
+> (If dealing in person, agreements should be signed so that additional work can be billed)
 | Client Name | Date | Signature |
 | --- | --- | --- |
 | xyz |  | xyz |
@@ -108,8 +109,3 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
 | Darcy Longrigg | 2/4/2025 | darcy|
-
-emails
-darcy - client and project name
-katie - 
-teeara - 
