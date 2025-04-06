@@ -18,7 +18,7 @@ May 4th, 2025
 
 ### End Date
 
-June 7th, 2025
+June 1st, 2025
 
 ***
 
