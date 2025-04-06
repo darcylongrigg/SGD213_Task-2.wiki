@@ -6,12 +6,16 @@ This section of the wiki discusses the technical requirements for <PROJECT NAME>
 
 ## Architectural Options
 
-### Component
+### Type 1
 
-### Inheritance
+### Type 2
 
-### Interfaces
+### Type 3
 
 
+***
 
 ## Chosen Architecture
+Outline the chosen architecture option and justify why we chose it
+
+Insert Diagrams
