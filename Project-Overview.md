@@ -102,6 +102,7 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 
 ## Signatures
 > (If dealing in person, agreements should be signed so that additional work can be billed)
+
 | Client Name | Date | Signature |
 | --- | --- | --- |
 | xyz |  | xyz |
