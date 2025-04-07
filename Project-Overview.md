@@ -72,11 +72,13 @@ The client is seeking a simple sidescroller platformer game to be developed with
 > * Does **not** require high quality art
 >     * Can use basic geometry
 >     * Should still look nice using colour palettes
+> * Client is not a programmer, so everything should be set up in a way where its intuitive and easy to swap assets, create pickups and create levels
 
 ### Assumptions
 > (What are you assuming based on client responses)
 > * UI art does not need to be high quality, will just use basic Unity UI sprites
 > * Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
+
 
 ---
 
