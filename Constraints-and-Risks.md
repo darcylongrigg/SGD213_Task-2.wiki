@@ -19,6 +19,10 @@
 
 * Continual communication through Discord to ensure the risk of misinterpretation is minimal.
 * Weekly check-ins and tracking tasks on Trello to ensure phases are completed on time.
+*Client is kept informed and up-to-date 
+
 
 ## Constraints
-* Tight timeframe.....
+* Tight timeframe
+* Project must be intuitive enough for a non-programmer to use, which limits complexity
+* Mixing 2D and 3D assets adds extra complexity and work to make the visuals and movement work seamlessly together
