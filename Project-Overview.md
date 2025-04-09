@@ -6,7 +6,7 @@
 ### Project Name
 ??xyz
 
-### Description ELABORATE ON PLS <333
+### Description 
 >(This is the elevator pitch, sell the idea)
 Players control a customizable character navigating an ever-changing environment with the goal of reaching the end of the level.
 Players can run, walk, jump and take damage in a 2D and 3D world.
