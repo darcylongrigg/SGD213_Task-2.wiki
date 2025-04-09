@@ -8,12 +8,18 @@ This section of the wiki discusses the technical requirements for <PROJECT NAME>
 
 ## Architecture Options
 
-### Type 1
+### Inheritance
+Allows a class to inherit behaviour from a parent class.
 
-### Type 2
 
-### Type 3
+### Interface
 
+
+
+### Component
+(what we used in task 1B)
+division of tasks into single responsibilities, designed to be swapped in and out on various game objects with relative ease.
+For example you may have a movement component that is used on several characters or enemies.
 
 ***
 
