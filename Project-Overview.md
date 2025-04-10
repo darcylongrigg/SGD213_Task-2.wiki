@@ -113,7 +113,7 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 
 | Client Name | Date | Signature |
 | --- | --- | --- |
-| xyz |  | xyz |
+| Abatha Rosette |  | xyz |
 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
