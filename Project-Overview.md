@@ -30,17 +30,23 @@ The client is seeking a simple sidescroller platformer game to be developed with
 * Player must be able to walk, run, jump, and be damaged.
 
 ### Communication
-> (Add communication via emails here)
+Do you have a name in mind for the game?
+> I don't mind what name it has. I'm happy for your team to come up with a development name.
 
-> (example questions from the template, we might wanna change or add some more?)
+When do you need the prototype by?
+> I'll need the prototype in 6 weeks time. 1st of June is the deadline. 
 
-> When do you need this prototype by?
+Do you need a menu system?
+> A menu system isn't needed for this prototype. Although, I don't mind if you add it.
+
+
+
+
+
 
 > What kind of games do you think are good?
 
 > Since you only need a prototype, are you happy for us to focus on gameplay and use based gemoetry for art assets?
-
-> Do you need a menu system?
 
 > Are there any themes you think are popular or you would like to see in your game?
 
