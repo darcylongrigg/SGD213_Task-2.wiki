@@ -59,6 +59,8 @@ MORE QUESTIONS HERE
 
 > User Interface, in game HUD displaying player stats such as health?
 
+Ask about audio
+
 ## Justification
 > explain your design decisions in regards to the clients requirements
 
@@ -81,16 +83,18 @@ MORE QUESTIONS HERE
 
 ### Expectations
 * Project delivered on time
+* Does **not** require high quality art
+     * Can use basic geometry
+     * Should still look nice using colour palettes
+* Client is not a programmer, so everything should be set up in a way where its intuitive and easy to swap assets, create pickups and create levels
 
 
 > * Weekly updates on progress
 > * Communication with the client when design issues encountered
 > * Quality transparent project management (add the client)
 > * Does **not** require audio
-> * Does **not** require high quality art
->     * Can use basic geometry
->     * Should still look nice using colour palettes
-> * Client is not a programmer, so everything should be set up in a way where its intuitive and easy to swap assets, create pickups and create levels
+
+
 
 ### Assumptions
 > (What are you assuming based on client responses)
