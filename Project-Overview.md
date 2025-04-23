@@ -41,26 +41,29 @@ Do you need a menu system?
 
 MORE QUESTIONS HERE
 
+> You mentioned you wanted something similar to the old-school Mario games, is there anything specific you like about these games?
+
+> Are there any specific enemies you would like in the game? such as flying enemies, ground enemies, enemies that follow you, enemies that shoot objects at you (Guns, Bow & Arrow)
 
 
 
 > Since you only need a prototype, are you happy for us to focus on gameplay and use based geometry for art assets?
 
-> Are there any themes you think are popular or you would like to see in your game?
-
 > what would you like the pickups to do? Such as Extra health, special abilities (Double jump, speed boost).
 
 > Would you prefer 2D or 3D sprites?
 
-> Are there any specific enemies you would like in the game? such as flying enemies, ground enemies, enemies that follow you, enemies that shoot objects at you (Guns, Bow & Arrow)
 
-> You mentioned you wanted something similar to the old-school Mario games, is there anything specific you like about these games?
+
+
+
+> User Interface, in game HUD displaying player stats such as health?
 
 ## Justification
 > explain your design decisions in regards to the clients requirements
 
 
-User Interface, in game HUD displaying player stats such as health?
+
 
 ---
 
