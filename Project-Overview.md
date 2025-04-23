@@ -54,10 +54,13 @@ MORE QUESTIONS HERE
 
 > Are there any specific enemies you would like in the game? such as flying enemies, ground enemies, enemies that follow you, enemies that shoot objects at you (Guns, Bow & Arrow)
 
-> Other then Mario, are there any other games you're inspired by?
+> You mentioned you wanted something similar to the old-school Mario games, is there anything specific you like about these games?
 
 ## Justification
 > explain your design decisions in regards to the clients requirements
+
+
+User Interface, in game HUD displaying player stats such as health?
 
 ---
 
@@ -65,18 +68,18 @@ MORE QUESTIONS HERE
 > (This section is about managing expectations; list out all of the qualities that will be in the final product)
 
 ### Requirements
-> (What are the requirements of the finished project?)
-> * Needs the product in 5 weeks.
-> * Gameplay should be fast-paced
-> * Rounds should be short
-> * Should be quick to restart
+* Needs the product by the 1st of June.
+* Does not require a menu system.
+
+
 > * Feedback is a major point
 > * People should be drawn to it by it's appearance
->     * Needs a catchy name
+> * Needs a catchy name
 
 ### Expectations
-> (What are the client's expectations?)
-> * Project delivered on time
+* Project delivered on time
+
+
 > * Weekly updates on progress
 > * Communication with the client when design issues encountered
 > * Quality transparent project management (add the client)
@@ -88,7 +91,7 @@ MORE QUESTIONS HERE
 
 ### Assumptions
 > (What are you assuming based on client responses)
-> * UI art does not need to be high quality, will just use basic Unity UI sprites
+* UI art does not need to be high quality, will just use basic Unity UI sprites
 > * Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
 
 
