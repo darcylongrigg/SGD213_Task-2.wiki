@@ -1,7 +1,6 @@
 # Project Overview
 
 ## Design
-> (How will you meet the client's brief, their expectations, and their requirements.)
 
 ### Project Name
 ??xyz
