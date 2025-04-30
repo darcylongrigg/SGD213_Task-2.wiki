@@ -9,15 +9,17 @@ This section of the wiki discusses the technical requirements for <PROJECT NAME>
 ## Architecture Options
 
 ### Inheritance
+WRITE A DESCRIPTION OF INHERITANCE BASED ARCHITECTURE AND TALK ABOUT THE PROS/CONS
+
 - Hierarchy of classes that inherit shared behavior
 
 - Allows a class to inherit behaviour from a parent class.
 - Object Oriented Programming
 - Allows shared functionality to be inherited and extended.
 
-
-
 ### Interface
+WRITE A DESCRIPTION OF INTERFACE BASED ARCHITECTURE AND TALK ABOUT THE PROS/CONS
+
 - Classes implement shared interfaces declaring behavior
 - A class that implements from an interface is responsible for defining the behaviours it inherits. 
 
