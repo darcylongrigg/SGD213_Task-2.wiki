@@ -19,9 +19,9 @@
 
 * Continual communication through Discord to ensure the risk of misinterpretation is minimal.
 * Weekly check-ins and tracking tasks on Trello to ensure phases are completed on time.
-* Client is kept informed and up-to-date 
+* Client is kept informed and up-to-date.
 
-* Scope in the project requirements a lot more than we usually would do 
+* Scope in the project requirements a lot more than we usually would do.
 
 
 ## Constraints
