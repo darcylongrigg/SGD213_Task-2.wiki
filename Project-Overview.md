@@ -7,6 +7,7 @@
 
 ### Description 
 >(This is the elevator pitch, sell the idea)
+
 Players control a customizable character navigating an ever-changing environment with the goal of reaching the end of the level.
 Players can run, walk, jump and take damage in a 2D and 3D world.
 The platforming is centered around the art style and incorporates both 2D and 3D elements.
@@ -120,11 +121,9 @@ Ask about audio
 ---
 
 ## Agreement
-> (List out the arrangement)
 Work will be completed to fit the provided Statement of Works, any work outside of this arrangement will be billed at our hourly rate, or, quoted separately.
 
 ## Signatures
-> (If dealing in person, agreements should be signed so that additional work can be billed)
 
 | Client Name | Date | Signature |
 | --- | --- | --- |
