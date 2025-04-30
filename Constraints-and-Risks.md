@@ -23,6 +23,8 @@
 
 * Scope in the project requirements a lot more than we usually would do.
 
+* We will all use the same coding conventions so that it's easier to read and work with each other code, we will use camel case.
+
 
 ## Constraints
 * Tight timeframe
