@@ -115,7 +115,7 @@ Ask about audio
 | ------------- |:-------------:|
 | Begin Client Specification Document (CSD) | 26/04/2025 |
 | Present CSD to Client | 04/05/2025 |
-| Begin Prototype | (DATE) |
+| Begin Prototype | 04/05/2025 |
 | Present Prototype To Client| 01/06/2025 |
 
 ---
