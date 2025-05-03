@@ -92,7 +92,7 @@ Ask about audio
 * Needs the product by the 1st of June.
 * Does not require a menu system.
 * Sprites by the power of 2 (128x128).
-* Player health isn't needed. Player respawns after taking damage.
+* Simple gameplay
 
 > * Feedback is a major point
 > * People should be drawn to it by it's appearance
@@ -114,6 +114,7 @@ Ask about audio
 ### Assumptions
 > (What are you assuming based on client responses)
 * UI art does not need to be high quality, will just use basic Unity UI sprites
+* Player health isn't needed. Player respawns after taking damage.
 > * Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
 
 
