@@ -41,5 +41,4 @@ Outline the chosen architecture option and justify why we chose it
 
 Probably will choose component because its a pretty simple game, client isn't a big coder so it'll be best for them, and our team is most comfortable/familiar with it.
 
-
-![UML](https://github.com/user-attachments/assets/c6e0467e-d3f7-41c2-b2fb-5a47a304732a)
+![UML](https://github.com/user-attachments/assets/b2c52d32-4020-493a-be8d-fce81715ebca)
