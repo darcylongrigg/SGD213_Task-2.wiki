@@ -91,7 +91,8 @@ Ask about audio
 ### Requirements
 * Needs the product by the 1st of June.
 * Does not require a menu system.
-* Sprites by the power of 2 (128x128)
+* Sprites by the power of 2 (128x128).
+* Player health isn't needed. Player respawns after taking damage.
 
 > * Feedback is a major point
 > * People should be drawn to it by it's appearance
