@@ -5,8 +5,7 @@
 ### Mario Style Sidescroller
 
 ### Description 
-Players control a character navigating a sidescrolling platformer.
-Players can run, walk, jump, take damage, interact with enemies and pickups in a 2D World.
+Players control a character navigating a sidescrolling platformer where they can walk, run, jump, take damage, and pick up collectables.
 
 ### Begin Date
 
