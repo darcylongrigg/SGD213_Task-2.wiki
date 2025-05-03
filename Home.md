@@ -6,7 +6,7 @@ This project is being completed by The Deep Studios for the Client, Abatha Roset
 The handover date for the project is the 1st of June 2025.
 
 
-##Mario Style Sidescroller Project Proposal
+## Mario Style Sidescroller Project Proposal
 
 A project by The Deep Studios development group
 
