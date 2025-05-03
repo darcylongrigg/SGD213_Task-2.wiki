@@ -37,9 +37,8 @@ One disadvantage is that you can end up with a lot of scripts which is hard to k
 ***
 
 ## Chosen Architecture
-Outline the chosen architecture option and justify why we chose it
 
-Probably will choose component because its a pretty simple game, client isn't a big coder so it'll be best for them, and our team is most comfortable/familiar with it.
+The architecture we have chosen to implement in our prototype is component-based. The main reason for choosing this approach was the client’s requirements for editable game systems. The client would like to focus on art and be able to easily navigate and create levels, enemies, and pickups, and by using a component-based system, we will be able to create a flexible and modular game structure that can adapt to the client’s needs.
 
 
 
