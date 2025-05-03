@@ -119,14 +119,7 @@ Ask about audio
 
 
 ---
-
-> (### Schedule of Rates)
-> (This is where you would list your hourly rates and time estimations)
-
 ## Milestones
-> (Breakdown of phases of development, with estimated delivery times)
-> In practice, if you were working on fixed price phases, you would also list expected payment after each phase.)
-
 | Phase | Completion Date |
 | ------------- |:-------------:|
 | Begin Client Specification Document (CSD) | 26/04/2025 |
