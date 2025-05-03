@@ -71,12 +71,13 @@ Would you like the health to be displayed in game?
 Would you like the option to pause the game?
 > It's not needed but I'd appreciate it given the time.
 
-Ask about audio
 
 ## Justification
 > explain your design decisions in regards to the clients requirements
 
-
+* The game will be inspired by the old school mario games, with enemies who can be defeated by jumping on their heads.
+* The prototype will use simple 2D geometry that the client will be able to switch out for their own sprites.
+* The player will be able to collect pickups that activate a double jump skill.
 
 
 ---
@@ -111,7 +112,6 @@ Ask about audio
 > (What are you assuming based on client responses)
 * UI art does not need to be high quality, will just use basic Unity UI sprites
 * Player health isn't needed. Player respawns after taking damage.
-> * Particles will be important, but since we shouldn't spend time on art, will use standard asset or free particle assets
 
 
 ---
