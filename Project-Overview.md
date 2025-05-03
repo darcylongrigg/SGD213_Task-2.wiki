@@ -8,9 +8,8 @@
 ### Description 
 >(This is the elevator pitch, sell the idea)
 
-Players control a customizable character navigating an ever-changing environment with the goal of reaching the end of the level.
-Players can run, walk, jump and take damage in a 2D and 3D world.
-The platforming is centered around the art style and incorporates both 2D and 3D elements.
+Players control a character navigating a sidescrolling platformer.
+Players can run, walk, jump, take damage, interact with enemies and pickups in a 2D World.
 
 ### Begin Date
 
