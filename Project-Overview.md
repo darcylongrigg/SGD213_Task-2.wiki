@@ -87,9 +87,6 @@ Would you like the option to pause the game?
 * Sprites by the power of 2 (128x128).
 * Simple gameplay
 
-> * Feedback is a major point
-> * People should be drawn to it by it's appearance
-> * Needs a catchy name
 
 ### Expectations
 * Project delivered on time
@@ -98,10 +95,7 @@ Would you like the option to pause the game?
      * Should still look nice using colour palettes
 * Client is not a programmer, so everything should be set up in a way where its intuitive and easy to swap assets, create pickups and create levels
 * Updates on progress every milestone
-> * Communication with the client when design issues encountered
-> * Quality transparent project management (add the client)
-> * Does **not** require audio
-
+* Quality transparent project management (add the client)
 
 
 ### Assumptions
