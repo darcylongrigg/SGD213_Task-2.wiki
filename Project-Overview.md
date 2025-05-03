@@ -73,8 +73,6 @@ Would you like the option to pause the game?
 
 
 ## Justification
-> explain your design decisions in regards to the clients requirements
-
 * The game will be inspired by the old school mario games, with enemies who can be defeated by jumping on their heads.
 * The prototype will use simple 2D geometry that the client will be able to switch out for their own sprites.
 * The player will be able to collect pickups that activate a double jump skill.
@@ -83,8 +81,6 @@ Would you like the option to pause the game?
 ---
 
 ## Statement of Works
-> (This section is about managing expectations; list out all of the qualities that will be in the final product)
-
 ### Requirements
 * Needs the product by the 1st of June.
 * Does not require a menu system.
@@ -109,7 +105,6 @@ Would you like the option to pause the game?
 
 
 ### Assumptions
-> (What are you assuming based on client responses)
 * UI art does not need to be high quality, will just use basic Unity UI sprites
 * Player health isn't needed. Player respawns after taking damage.
 
