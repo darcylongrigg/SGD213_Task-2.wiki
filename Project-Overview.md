@@ -143,8 +143,8 @@ Work will be completed to fit the provided Statement of Works, any work outside 
 
 | Client Name | Date | Signature |
 | --- | --- | --- |
-| Abatha Rosette |  | xyz |
+| Abatha Rosette | 03/05/2025 | Abatha |
 
 | Team Rep. | Date | Signature |
 | --- | --- | --- |
-| Darcy Longrigg | 2/4/2025 | darcy|
+| Darcy Longrigg | 02/04/2025 | darcy|
