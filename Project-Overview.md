@@ -2,8 +2,7 @@
 
 ## Design
 
-### Project Name
-??xyz
+### Mario Style Sidescroller
 
 ### Description 
 >(This is the elevator pitch, sell the idea)
