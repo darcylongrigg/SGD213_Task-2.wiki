@@ -11,13 +11,11 @@ This section of the wiki discusses the technical requirements for <PROJECT NAME>
 ## Architecture Options
 
 ### Inheritance
-WRITE A DESCRIPTION OF INHERITANCE BASED ARCHITECTURE AND TALK ABOUT THE PROS/CONS
+Inheritance based architecture involves a hierarchy of classes that inherit shared behaviour. This method allows for subclasses or child classes to directly inherit the same behaviour from a parent class, allowing for a more streamlined and efficient approach if the child classes must have the same attributes and behaviour as the parent class during development.
 
-- Hierarchy of classes that inherit shared behavior
+One of the strengths of inheritance based architecture is that there is no need to rewrite code numerous times. This allows for a more efficient and risk-free transition when creating new code, which directly saves time and resources there is little to no risk of any coding errors if the code is inherited.
 
-- Allows a class to inherit behaviour from a parent class.
-- Object Oriented Programming
-- Allows shared functionality to be inherited and extended.
+A major downside to inheritance based architecture is that it is limited to one base class inherited, and if the code needs to be tweaked or changed in any way differentiating from the parent class, it will be a lot of work to change it, thus creating inefficiency. Inheritance based architecture is effective when it is suitable, but should not be pushed when other strategies and methods are much more helpful for different scenarios.
 
 ### Interface
 Interfaces are abstract blueprints that define methods and properties, similar to a set of instructions, but doesn’t define how they are implemented. When a class implements an interface, it is responsible for providing the definition for these methods and properties.
