@@ -1,3 +1,5 @@
+
+
 # Architecture
 
 ## Overview
@@ -42,3 +44,4 @@ Outline the chosen architecture option and justify why we chose it
 Probably will choose component because its a pretty simple game, client isn't a big coder so it'll be best for them, and our team is most comfortable/familiar with it.
 
 Insert Diagrams
+![UML](https://github.com/user-attachments/assets/c6e0467e-d3f7-41c2-b2fb-5a47a304732a)
