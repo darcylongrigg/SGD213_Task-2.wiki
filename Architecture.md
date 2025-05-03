@@ -30,9 +30,9 @@ However, is interfaces are used improperly, they can lead to unnecessary complex
 ### Component
 Component-based architecture breaks down behaviours of entities into single-responsibility components. These components are designed to be swapped in and out of different entities/objects. For example, you may have different components for health, movement, and attack which can be applied to different characters or enemies.
 
-Promotes code reusability and once set up it can make creating new entities or objects quite simple. 
+One of the advantages of using a component-based architecture is that it promotes code reusability and once set up it can make creating new entities or objects quite simple. 
 
-One disadvantage is that you can end up with a lot of scripts which is hard to keep track of, as you get more scripts its becomes harder to manage interactions between scripts.
+One disadvantage is that with a larger project you can eventually end up with a lot of scripts, which becomes a lot harder to keep track of. This also makes it a lot harder to ensure seamless communication between scripts.
 
 ***
 
