@@ -2,8 +2,6 @@
 
 ## Risks
 
-### Risk Identification
-
 Short Timeframe
   * Working quickly is often error-prone and bugs may be present in prototype due to the short turn-around.
   * Possibility of not finishing the project in time.
@@ -12,9 +10,11 @@ Working in a group
   * Failure to fetch and merge prior to pushing could undo other team members work.
   * Team members may have different ideas or interperations of the project, leading to misunderstandings.
 
+
 ## Constraints
 * Tight timeframe
 * Project must be intuitive enough for a non-programmer to use, which limits complexity
+
 
 ## Risk Management
 Short Timeframe
