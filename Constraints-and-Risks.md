@@ -27,6 +27,7 @@ Working in a group
 
 Managing Errors
 * Testing will be undertaken throughout prototype development.
+* GitHub will be used to commit regularly, which will help with tracking progress and maintaining version control
 
 
 
