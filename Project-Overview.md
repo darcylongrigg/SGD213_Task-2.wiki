@@ -39,25 +39,42 @@ When do you need the prototype by?
 Do you need a menu system?
 > A menu system isn't needed for this prototype. Although, I don't mind if you add it.
 
-MORE QUESTIONS HERE
+You mentioned you wanted something similar to the old-school Mario games, is there anything specific you like about these games?
+> I like how simple the retro Mario games are!
 
-> You mentioned you wanted something similar to the old-school Mario games, is there anything specific you like about these games?
+Is there a particular theme you're aiming for? Such as Fantasy, Sci-Fi, Apocalypse
+> Nothing too complicated. I don't need art to be in the game for the prototype.
 
-> Are there any specific enemies you would like in the game? such as flying enemies, ground enemies, enemies that follow you, enemies that shoot objects at you (Guns, Bow & Arrow)
+Do you have a target audience in mind for the game? Such as a specific age range, will it be competitive or casual.
+> It'll be a very casual type of project. 
+
+Would you like us to develop testing stages so you may test the prototype?
+> I'm fine to wait until it's ready. 
+
+Would you prefer 2D or 3D sprites?
+>2D would be great! But I can work with 3D if that's more preferable to you. 
+
+Is there any assets or references you have gathered so far?
+> Nothing so far. Ideally I'd like to have the sprites done be by the power of 2. 128x128 and so on. If 3D then making sure that all objects are scaled. > E.g. Character is 2 units tall. Blocks are 1 unit tall. 
 
 
+Should the player interact with enemies similar to Mario? i.e. Jumping on the enemies heads to defeat them
+OR
+> Yep!
+Should the player use weapons to defeat enemies? i.e. Guns, Bow & arrow, Sling shot, magic powers.
+> Jumping on them would be enough for this project.
 
-> Since you only need a prototype, are you happy for us to focus on gameplay and use based geometry for art assets?
+What would you like the pickups to do? Such as Healing, special abilities (Double jump, speed boost)
+> I'll leave that to you but I could see an upgrade that affect the players jump.
 
-> what would you like the pickups to do? Such as Extra health, special abilities (Double jump, speed boost).
+Are there any specific enemies you would like in the game? such as flying enemies, ground enemies, enemies that follow you, enemies that shoot objects at you (Guns, Bow & Arrow, throwing stones, magic)
+> Just an enemy that walks back and forth between two points.
 
-> Would you prefer 2D or 3D sprites?
+Would you like the health to be displayed in game?
+> The player would ideally respawn after taking any damage. Health isn't needed.
 
-
-
-
-
-> User Interface, in game HUD displaying player stats such as health?
+Would you like the option to pause the game?
+> It's not needed but I'd appreciate it given the time.
 
 Ask about audio
 
