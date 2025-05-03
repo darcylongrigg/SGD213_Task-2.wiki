@@ -91,7 +91,7 @@ Ask about audio
 ### Requirements
 * Needs the product by the 1st of June.
 * Does not require a menu system.
-
+* Sprites by the power of 2 (128x128)
 
 > * Feedback is a major point
 > * People should be drawn to it by it's appearance
@@ -103,9 +103,7 @@ Ask about audio
      * Can use basic geometry
      * Should still look nice using colour palettes
 * Client is not a programmer, so everything should be set up in a way where its intuitive and easy to swap assets, create pickups and create levels
-
-
-> * Weekly updates on progress
+* Updates on progress every milestone
 > * Communication with the client when design issues encountered
 > * Quality transparent project management (add the client)
 > * Does **not** require audio
